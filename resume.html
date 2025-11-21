@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Devadharshini S - Resume</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        width: 800px;
+        margin: 20px auto;
+        background: #fff;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+        margin: 0;
+        font-size: 32px;
+        text-align: center;
+    }
+    h2 {
+        margin-top: 25px;
+        font-size: 20px;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 5px;
+    }
+    p { line-height: 1.5; }
+    .info {
+        text-align: center;
+        margin-top: 10px;
+        color: #444;
+    }
+    .section { margin-top: 20px; }
+    ul { margin: 0; padding-left: 18px; }
+    .edit-btn {
+        margin-top: 20px;
+        padding: 10px 15px;
+        background: #007BFF;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<div class="container" id="resume">
+
+    <h1 id="name">DEVADHARSHINI S</h1>
+
+    <p class="info">
+        <b>Student, Sathyabama Engineering College</b><br>
+        📞 <span id="phone">‪+91 9025534804‬</span> |
+        ✉ <span id="email">devasubramani85@gmail.com</span>
+    </p>
+
+    <h2>Career Objective</h2>
+    <p id="objective">
+        Enthusiastic and ambitious second-year engineering student willing to pursue a challenging 
+        career and be a part of a progressive organization where I can evolve my knowledge and 
+        gain more skills and experience in the field of Software Development.
+    </p>
+
+    <h2>Academic Profile</h2>
+    <p id="education">
+        <b>B.Tech – Information Technology (2027)</b><br>
+        Sathyabama Engineering College, Semmencherry, Chennai<br>
+        Sathyabama University
+    </p>
+
+    <h2>Skills</h2>
+    <ul id="skills">
+        <li>Communication</li>
+        
+        <li>Java</li>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Team Work</li>
+        <li>Leadership Quality</li>
+    </ul>
+
+    <h2>Personal Details</h2>
+    <p id="personal">
+        <b>Father Name:</b> Subramani P<br>
+        <b>Date of Birth:</b> 02/02/2006<br>
+        <b>Nationality:</b> Indian<br>
+        <b>Languages Known:</b> Tamil, English<br>
+        <b>Address:</b> Ettiyamman Kovil Street, Devalapuram, Ambur, Thirupattur (DT), Tamil Nadu – 635802<br>
+        <b>LinkedIn:</b> 
+        <a href="https://www.linkedin.com/in/deva-dharshini-8b7611318/" target="_blank">
+            Click Here
+        </a>
+    </p>
+
+    <h2>Declaration</h2>
+    <p id="declaration">
+        I hereby declare that the above written particulars are true to the best of my knowledge and belief.
+    </p>
+    <p><b>Place:</b> Chennai<br>
+       <b>Signature:</b> <i>Devadharshini S</i></p>
+
+    <button class="edit-btn" onclick="editResume()">Edit Resume</button>
+</div>
+
+<script>
+function editResume(){
+    let name = prompt("Enter Name:", document.getElementById("name").innerText);
+    if(name) document.getElementById("name").innerText = name;
+
+    let phone = prompt("Enter Phone:", document.getElementById("phone").innerText);
+    if(phone) document.getElementById("phone").innerText = phone;
+
+    let email = prompt("Enter Email:", document.getElementById("email").innerText);
+    if(email) document.getElementById("email").innerText = email;
+
+    let objective = prompt("Edit Career Objective:", document.getElementById("objective").innerText);
+    if(objective) document.getElementById("objective").innerText = objective;
+}
+</script>
+
+</body>
+</html>

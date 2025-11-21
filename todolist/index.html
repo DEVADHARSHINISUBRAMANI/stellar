@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>To-Do List</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f2f2f2;
+        display:flex;
+        justify-content:center;
+        align-items:flex-start;
+        height:100vh;
+        padding-top:40px;
+    }
+    .container{
+        background:white;
+        width:350px;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+    h2{
+        text-align:center;
+    }
+    #inputBox{
+        width:100%;
+        padding:10px;
+        border:1px solid #ccc;
+        border-radius:5px;
+        margin-bottom:10px;
+    }
+    button{
+        width:100%;
+        padding:10px;
+        background:blue;
+        color:white;
+        border:none;
+        border-radius:5px;
+        cursor:pointer;
+        margin-bottom:15px;
+    }
+    button:hover{
+        background:darkblue;
+    }
+    ul{
+        padding:0;
+    }
+    li{
+        list-style:none;
+        padding:10px;
+        background:#e7e7e7;
+        margin-bottom:8px;
+        border-radius:5px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:10px;
+    }
+    .delete{
+        background:red;
+        color:white;
+        padding:5px 8px;
+        border-radius:4px;
+        cursor:pointer;
+    }
+    .edit{
+        background:green;
+        color:white;
+        padding:5px 8px;
+        border-radius:4px;
+        cursor:pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>To-Do List</h2>
+
+    <input type="text" id="inputBox" placeholder="Enter task...">
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

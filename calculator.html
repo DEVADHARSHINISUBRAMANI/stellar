@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basic Calculator</title>
+  <style>
+    body {font-family: Arial; display:flex; justify-content:center; align-items:center; height:100vh; background:lightblue}
+    .calc {background:pink; padding:20px; border-radius:10px; width:280px; box-shadow:0 4px 10px black(0,0,0,0.1);} 
+    input {width:100%; height:50px; text-align:right; font-size:22px; margin-bottom:10px; padding:5px;}
+    button {width:55px; height:55px; font-size:18px; margin:5px; cursor: pointer;}
+    .equal {width:120px; background:lightgoldenrodyellow; color:black;}
+  </style>
+</head>
+<body>
+  <center>
+
+  <div class="calc">
+
+    <input type="text" id="display" disabled />
+
+    <div>
+      <button onclick="clearDisplay()">C</button>
+      <button onclick="backspace()">⌫</button>
+      <button onclick="append('/')">/</button>
+      <button onclick="append('*')">*</button>
+    </div>
+
+    <div>
+      <button onclick="append('7')">7</button>
+      <button onclick="append('8')">8</button>
+      <button onclick="append('9')">9</button>
+      <button onclick="append('-')">-</button>
+    </div>
+
+    <div>
+      <button onclick="append('4')">4</button>
+      <button onclick="append('5')">5</button>
+      <button onclick="append('6')">6</button>
+      <button onclick="append('+')">+</button>
+    </div>
+
+    <div>
+      <button onclick="append('1')">1</button>
+      <button onclick="append('2')">2</button>
+      <button onclick="append('3')">3</button>
+       <button onclick="append('0')">0</button>
+       <button onclick="append('.')">.</button>
+      <button onclick="calculate()" class="equal">=</button>
+    </div>
+
+  <script>
+    let display = document.getElementById('display');
+
+    function append(n) {
+      display.value += n;
+    }
+
+    function clearDisplay() {
+      display.value = '';
+    }
+
+    function delChar() {n
+      display.value = display.value.slice(0, -1);
+    }
+
+    function calculate() {
+      try {
+        display.value = eval(display.value);
+      } catch {
+        display.value = 'Error';
+      }
+    }
+  </script>
+  </center>
+</body>
+</html>
